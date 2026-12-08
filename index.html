@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SongSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="IMG-20261106-WA1061_edit_14341615001819.jpg" class="f" alt="SongSpace">
+    </header>
+
+    <div class="a">
+        <!-- Últimas canciones reproducidas -->
+        <aside class="c b">
+            <h2>Last Played</h2>
+            <ul id="history" class="lista"></ul>
+        </aside>
+
+        <!-- Buscador y resultados -->
+        <main class="c d">
+            <img src="IMG-20261106-WA7378.jpg" class="g" alt="SongSpace">
+            <input id="searchInput" class="h" type="text"
+                   placeholder="Busca algo para iniciar" autocomplete="off">
+            <p id="status" class="status"></p>
+            <ul id="results" class="lista"></ul>
+        </main>
+
+        <!-- Reproductor -->
+        <aside class="c e">
+            <h2>Playing</h2>
+            <div id="playerBox" class="player-box">
+                <div id="player"></div>
+            </div>
+            <p id="nowTitle" class="now-title">Nada en reproducción</p>
+            <p id="nowChannel" class="now-channel"></p>
+            <div class="controls">
+                <button id="btnPrev" type="button" aria-label="Anterior">⏮</button>
+                <button id="btnPlay" type="button" aria-label="Reproducir o pausar">▶</button>
+                <button id="btnNext" type="button" aria-label="Siguiente">⏭</button>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="foot">
+        <p>encuentra nuestras redes sociales:</p>
+        <a>Instagram</a> <a>Facebook</a> <a>Twitter (X)</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
